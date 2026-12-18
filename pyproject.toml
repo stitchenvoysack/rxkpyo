@@ -1,0 +1,17 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "power-trading-agent"
+version = "1.2.0"
+description = "Auditable local electricity-trading research runtime"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+power-trading-agent = "power_trading_agent.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["power_trading_agent*"]
